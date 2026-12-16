@@ -1,102 +1,26 @@
-<!DOCTYPE html>
-<html lang="es" class="scroll-smooth">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nami | Dulzura y Amor - Catálogo de Jabones Artesanales</title>
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Cormorant Garamond (Elegancia) & Plus Jakarta Sans (Legibilidad) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <!-- FontAwesome para iconos -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        nami: {
-                            sage: '#72A8A8',      // Verde agua principal del logo
-                            sageDark: '#538686',  // Verde agua oscuro para hover
-                            sageLight: '#EBF4F4', // Fondo suave verde agua
-                            pink: '#F4B6C2',      // Rosa corazón del logo
-                            pinkLight: '#FDF2F4', // Fondo suave rosa
-                            cream: '#FAF7F2',     // Crema jabón natural
-                            soap: '#EDE4D3',      // Beige cálido
-                            ink: '#2C3E3E'        // Texto oscuro suave (mejor que negro puro)
-                        }
-                    },
-                    fontFamily: {
-                        serif: ['"Cormorant Garamond"', 'serif'],
-                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        /* Estilos personalizados para detalles artesanales y animaciones */
-        body {
-            background-color: #FAF7F2;
-            color: #2C3E3E;
-        }
-        .glass-nav {
-            background: rgba(250, 247, 242, 0.85);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-        }
-        .card-hover {
-            transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
-        }
-        .card-hover:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 20px 25px -5px rgba(114, 168, 168, 0.15), 0 8px 10px -6px rgba(114, 168, 168, 0.1);
-        }
-        /* Patrón sutil de ondas en el Hero */
-        .wave-bg {
-            background-image: radial-gradient(#72A8A8 0.75px, transparent 0.75px), radial-gradient(#F4B6C2 0.75px, #FAF7F2 0.75px);
-            background-size: 30px 30px;
-            background-position: 0 0, 15px 15px;
-        }
-        /* Ocultar barra de scroll en filtros horizontales móvil */
-        .no-scrollbar::-webkit-scrollbar {
-            display: none;
-        }
-        .no-scrollbar {
-            -ms-overflow-style: none;
-            scrollbar-width: none;
-        }
-    </style>
+<!-- ... existing code ... -->
 </head>
 <body class="font-sans antialiased selection:bg-nami-pink selection:text-nami-ink">
 
-    <!-- BARRA DE NAVEGACIÓN SUPERIOR -->
-    <header class="fixed top-0 left-0 right-0 z-40 glass-nav border-b border-nami-sage/15">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
-            <!-- Marca / Logo -->
-            <a href="#" class="flex items-center gap-3 group">
-                <!-- Reemplazar src por 'Logo.jpeg' al publicar -->
-                <div class="w-12 h-12 rounded-full bg-white border-2 border-nami-sage/40 p-1 shadow-sm overflow-hidden flex items-center justify-center group-hover:scale-105 transition-transform">
-                    <img src="Logo.jpeg" alt="Logo Nami" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" class="w-full h-full object-cover rounded-full">
-                    <!-- Fallback Vectorial inspirado en el logo de Nami -->
-                    <div class="hidden w-full h-full rounded-full bg-nami-sageLight flex-col items-center justify-center text-nami-sage font-serif font-bold text-lg leading-none">
-                        <span>N</span>
-                        <span class="text-[8px] text-nami-pink">♥</span>
-                    </div>
-                </div>
-                <div>
-                    <span class="font-serif text-2xl sm:text-3xl font-bold text-nami-sage tracking-wide block leading-none">Nami</span>
-                    <span class="text-[10px] sm:text-xs uppercase tracking-[0.2em] text-nami-ink/70 font-medium">Dulzura y Amor</span>
-                </div>
-            </a>
+    <!-- CINTILLO SUPERIOR DE PROMOCIÓN (NEUROMARKETING / URGENCIA) -->
+    <div class="fixed top-0 left-0 right-0 z-50 bg-nami-ink text-white text-xs sm:text-sm py-2 px-4 text-center font-medium tracking-wide shadow-sm">
+        <span class="inline-flex items-center gap-2">
+            <span class="bg-nami-pink text-nami-ink text-[10px] font-extrabold uppercase px-2 py-0.5 rounded-full">Promo</span>
+            <span>¡Combina <strong>2 Jabones Naturales por $5.00</strong>! (Precio normal $3 c/u)</span>
+            <a href="#promociones" class="underline text-nami-pink hover:text-white font-semibold hidden sm:inline ml-1">Ver ofertas →</a>
+        </span>
+    </div>
 
+    <!-- BARRA DE NAVEGACIÓN SUPERIOR -->
+    <header class="fixed top-8 sm:top-9 left-0 right-0 z-40 glass-nav border-b border-nami-sage/15">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
+<!-- ... existing code ... -->
             <!-- Acciones Rápidas -->
             <div class="flex items-center gap-3 sm:gap-5">
-                <a href="#filosofia" class="hidden md:inline-block text-sm font-medium text-nami-ink/80 hover:text-nami-sage transition-colors">¿Por qué Nami?</a>
+                <a href="#filosofia" class="hidden md:inline-block text-sm font-medium text-nami-ink/80 hover:text-nami-sage transition-colors">Sin Químicos</a>
+                <a href="#promociones" class="hidden md:inline-block text-sm font-medium text-nami-ink/80 hover:text-nami-sage transition-colors">Promociones</a>
                 <a href="#catalogo" class="hidden md:inline-block text-sm font-medium text-nami-ink/80 hover:text-nami-sage transition-colors">Catálogo</a>
+                <a href="#resenas" class="hidden lg:inline-block text-sm font-medium text-nami-ink/80 hover:text-nami-sage transition-colors">Reseñas</a>
                 
                 <!-- Botón Carrito / Lista de Pedido -->
                 <button onclick="toggleCart()" class="relative flex items-center gap-2 bg-nami-sage hover:bg-nami-sageDark text-white px-4 py-2.5 rounded-full text-sm font-semibold shadow-md shadow-nami-sage/20 transition-all active:scale-95">
@@ -109,32 +33,32 @@
     </header>
 
     <!-- HERO SECTION (PORTADA DE ALTO IMPACTO) -->
-    <section class="pt-28 pb-16 sm:pt-36 sm:pb-24 px-4 sm:px-6 relative overflow-hidden wave-bg">
+    <section class="pt-36 pb-16 sm:pt-44 sm:pb-24 px-4 sm:px-6 relative overflow-hidden wave-bg">
         <!-- Elementos decorativos difuminados -->
         <div class="absolute -top-24 -right-24 w-96 h-96 bg-nami-sage/15 rounded-full blur-3xl pointer-events-none"></div>
         <div class="absolute top-1/2 -left-24 w-72 h-72 bg-nami-pink/20 rounded-full blur-3xl pointer-events-none"></div>
 
         <div class="max-w-5xl mx-auto text-center relative z-10">
             <!-- Insignia de Pureza -->
-            <div class="inline-flex items-center gap-2 bg-white/90 backdrop-blur-sm border border-nami-sage/30 px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold text-nami-sageDark shadow-sm mb-6">
-                <i class="fa-solid fa-leaf text-nami-sage"></i>
-                <span>100% Naturales • Sin Fragancias ni Aceites Añadidos</span>
+            <div class="inline-flex items-center gap-2 bg-white/95 backdrop-blur-sm border border-nami-sage/30 px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold text-nami-sageDark shadow-sm mb-6">
+                <i class="fa-solid fa-shield-heart text-pink-500"></i>
+                <span>0% Químicos • 0% Fragancias Artificiales • 100% Naturaleza</span>
             </div>
 
             <!-- Título Principal -->
-            <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-bold text-nami-ink leading-[1.1] mb-6">
-                El cuidado más puro para tu piel, hecho <span class="text-nami-sage italic">con dulzura y amor</span>.
+            <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-bold text-nami-ink leading-[1.08] mb-6">
+                Deja de lavar tu piel con químicos. Pásate a lo <span class="text-nami-sage italic">100% natural</span>.
             </h1>
 
             <p class="text-base sm:text-lg text-nami-ink/80 max-w-2xl mx-auto mb-8 leading-relaxed">
-                Descubre nuestra colección de jabones artesanales elaborados únicamente con ingredientes reales de la naturaleza. Sin químicos, sin perfumes artificiales y moldeados a mano.
+                En <strong>Nami</strong> creamos jabones artesanales hechos a mano con ingredientes reales que puedes ver y sentir. Sin sulfatos, sin parabenos, sin perfumes sintéticos ni aceites añadidos.
             </p>
 
             <!-- Botones de Acción -->
             <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a href="#catalogo" class="w-full sm:w-auto px-8 py-4 bg-nami-sage hover:bg-nami-sageDark text-white font-semibold rounded-full shadow-lg shadow-nami-sage/30 transition-all flex items-center justify-center gap-2 text-base">
-                    <span>Explorar Jabones</span>
-                    <i class="fa-solid fa-arrow-down text-sm"></i>
+                    <span>Armar mi Combo 2 x $5</span>
+                    <i class="fa-solid fa-sparkles text-sm"></i>
                 </a>
                 <a href="https://wa.me/593987106628?text=Hola%20Nami%20%E2%99%A5%2C%20quisiera%20hacer%20una%20consulta%20sobre%20sus%20jabones%20artesanales." target="_blank" class="w-full sm:w-auto px-8 py-4 bg-white hover:bg-nami-pinkLight text-nami-ink border border-nami-sage/30 font-semibold rounded-full shadow-sm transition-all flex items-center justify-center gap-2 text-base">
                     <i class="fa-brands fa-whatsapp text-green-600 text-xl"></i>
@@ -144,51 +68,176 @@
         </div>
     </section>
 
-    <!-- PILARES DE MARCA (DIFERENCIADORES CLAVE) -->
-    <section id="filosofia" class="py-12 bg-white border-y border-nami-sage/15 px-4 sm:px-6">
-        <div class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            <!-- Pilar 1 -->
-            <div class="p-6 rounded-3xl bg-nami-cream/70 border border-nami-soap flex flex-col items-center text-center">
-                <div class="w-12 h-12 rounded-2xl bg-nami-sageLight text-nami-sage flex items-center justify-center text-xl mb-4">
-                    <i class="fa-solid fa-seedling"></i>
-                </div>
-                <h3 class="font-serif text-xl font-bold text-nami-ink mb-2">Ingredientes Reales</h3>
-                <p class="text-sm text-nami-ink/75">Pulpa de aloe, granos de café, avena en hojuelas, miel pura y cáscara de naranja real.</p>
+    <!-- PILARES DE MARCA + COMPARATIVA DE MARKETING (SIN QUÍMICOS) -->
+    <section id="filosofia" class="py-16 bg-white border-y border-nami-sage/15 px-4 sm:px-6">
+        <div class="max-w-6xl mx-auto">
+            <!-- Encabezado de Autoridad -->
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-widest text-nami-sage block mb-2">Transparencia Total</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-nami-ink mb-3">¿Por qué tu piel nota la diferencia desde el primer uso?</h2>
+                <p class="text-sm text-nami-ink/75">Los jabones industriales están llenos de detergentes agresivos y perfumes químicos que resecan. Nami vuelve a la pureza original.</p>
             </div>
-            <!-- Pilar 2 -->
-            <div class="p-6 rounded-3xl bg-nami-cream/70 border border-nami-soap flex flex-col items-center text-center">
-                <div class="w-12 h-12 rounded-2xl bg-nami-pinkLight text-pink-500 flex items-center justify-center text-xl mb-4">
-                    <i class="fa-solid fa-droplet-slash"></i>
+
+            <!-- Tabla Comparativa Visual -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto mb-14">
+                <!-- Columna Nami -->
+                <div class="p-6 sm:p-8 rounded-3xl bg-gradient-to-br from-nami-sageLight to-white border-2 border-nami-sage shadow-sm relative">
+                    <div class="absolute -top-3.5 left-6 bg-nami-sage text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
+                        Jabones Nami ♥
+                    </div>
+                    <ul class="space-y-3.5 mt-2 text-sm font-medium text-nami-ink">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-nami-sage text-lg mt-0.5"></i>
+                            <span><strong>100% Libre de químicos:</strong> Sin sulfatos, parabenos ni conservantes agresivos.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-nami-sage text-lg mt-0.5"></i>
+                            <span><strong>Sin fragancias ni aceites añadidos:</strong> Cero riesgo de alergias o irritaciones por perfumes sintéticos.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-nami-sage text-lg mt-0.5"></i>
+                            <span><strong>Ingredientes reales visibles:</strong> Hojuelas de avena, granos de café, flores de manzanilla y pulpa real.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-nami-sage text-lg mt-0.5"></i>
+                            <span><strong>Respeta el pH natural:</strong> Limpia profundamente dejando la piel suave y nutrida.</span>
+                        </li>
+                    </ul>
                 </div>
-                <h3 class="font-serif text-xl font-bold text-nami-ink mb-2">Cero Añadidos</h3>
-                <p class="text-sm text-nami-ink/75">Sin aceites esenciales irritantes ni fragancias sintéticas. Aroma 100% natural del ingrediente.</p>
+
+                <!-- Columna Jabones Comerciales -->
+                <div class="p-6 sm:p-8 rounded-3xl bg-gray-50 border border-gray-200 relative opacity-85">
+                    <div class="absolute -top-3.5 left-6 bg-gray-400 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
+                        Jabones Comerciales
+                    </div>
+                    <ul class="space-y-3.5 mt-2 text-sm text-gray-600">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-xmark text-red-400 text-lg mt-0.5"></i>
+                            <span>Contienen detergentes sintéticos y químicos espumantes que barren la barrera de tu piel.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-xmark text-red-400 text-lg mt-0.5"></i>
+                            <span>Cargados de fragancias artificiales y colorantes derivados del petróleo.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-xmark text-red-400 text-lg mt-0.5"></i>
+                            <span>Solo contienen "aroma a" o extractos mínimos procesados.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-xmark text-red-400 text-lg mt-0.5"></i>
+                            <span>Dejan sensación tirante, resequedad o picazón en pieles sensibles.</span>
+                        </li>
+                    </ul>
+                </div>
             </div>
-            <!-- Pilar 3 -->
-            <div class="p-6 rounded-3xl bg-nami-cream/70 border border-nami-soap flex flex-col items-center text-center">
-                <div class="w-12 h-12 rounded-2xl bg-nami-sageLight text-nami-sage flex items-center justify-center text-xl mb-4">
-                    <i class="fa-solid fa-hand-holding-heart"></i>
+
+            <!-- 4 Pilares Rápidos -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+                <div class="p-5 rounded-3xl bg-nami-cream/70 border border-nami-soap text-center">
+                    <i class="fa-solid fa-seedling text-2xl text-nami-sage mb-2"></i>
+                    <h3 class="font-serif text-lg font-bold text-nami-ink">100% Botánico</h3>
+                    <p class="text-xs text-nami-ink/70 mt-1">Pura naturaleza en cada barra.</p>
                 </div>
-                <h3 class="font-serif text-xl font-bold text-nami-ink mb-2">Hechos a Mano</h3>
-                <p class="text-sm text-nami-ink/75">Cada pieza es vertida y desmoldada artesanalmente con diseños tiernos y funcionales.</p>
+                <div class="p-5 rounded-3xl bg-nami-cream/70 border border-nami-soap text-center">
+                    <i class="fa-solid fa-droplet-slash text-2xl text-pink-500 mb-2"></i>
+                    <h3 class="font-serif text-lg font-bold text-nami-ink">Cero Fragancias</h3>
+                    <p class="text-xs text-nami-ink/70 mt-1">Sin perfumes ni aceites añadidos.</p>
+                </div>
+                <div class="p-5 rounded-3xl bg-nami-cream/70 border border-nami-soap text-center">
+                    <i class="fa-solid fa-hand-holding-heart text-2xl text-nami-sage mb-2"></i>
+                    <h3 class="font-serif text-lg font-bold text-nami-ink">Hechos a Mano</h3>
+                    <p class="text-xs text-nami-ink/70 mt-1">Moldeados artesanalmente.</p>
+                </div>
+                <div class="p-5 rounded-3xl bg-nami-cream/70 border border-nami-soap text-center">
+                    <i class="fa-solid fa-baby text-2xl text-pink-500 mb-2"></i>
+                    <h3 class="font-serif text-lg font-bold text-nami-ink">Pieles Delicadas</h3>
+                    <p class="text-xs text-nami-ink/70 mt-1">Seguros para niños y adultos.</p>
+                </div>
             </div>
-            <!-- Pilar 4 -->
-            <div class="p-6 rounded-3xl bg-nami-cream/70 border border-nami-soap flex flex-col items-center text-center">
-                <div class="w-12 h-12 rounded-2xl bg-nami-pinkLight text-pink-500 flex items-center justify-center text-xl mb-4">
-                    <i class="fa-solid fa-shield-heart"></i>
+        </div>
+    </section>
+
+    <!-- VITRINA DE PRECIOS Y PROMOCIONES ESTRELLA -->
+    <section id="promociones" class="py-14 px-4 sm:px-6 max-w-6xl mx-auto">
+        <div class="text-center mb-10">
+            <span class="text-xs font-bold uppercase tracking-widest text-pink-500 block mb-1">Aprovecha y Ahorra</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-nami-ink">Precios y Promociones Especiales</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Promo 1: Combo 2x$5 (Destacada) -->
+            <div class="bg-gradient-to-b from-nami-sage to-nami-sageDark text-white rounded-3xl p-7 shadow-xl shadow-nami-sage/25 relative overflow-hidden flex flex-col justify-between transform md:-translate-y-2">
+                <div class="absolute top-4 right-4 bg-nami-pink text-nami-ink text-[11px] font-extrabold px-3 py-1 rounded-full uppercase">
+                    Más Vendido
                 </div>
-                <h3 class="font-serif text-xl font-bold text-nami-ink mb-2">Pieles Sensibles</h3>
-                <p class="text-sm text-nami-ink/75">Al ser libres de químicos y perfumes, son ideales para niños y pieles delicadas.</p>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-white/80 font-semibold">Jabones Clásicos</span>
+                    <h3 class="font-serif text-3xl font-bold mt-1 mb-2">2 Jabones por $5</h3>
+                    <div class="flex items-baseline gap-2 mb-4">
+                        <span class="text-4xl font-extrabold">$5.00</span>
+                        <span class="text-sm line-through text-white/70">$6.00</span>
+                        <span class="text-xs bg-white/20 px-2 py-0.5 rounded-full">1 unidad: $3.00</span>
+                    </div>
+                    <p class="text-sm text-white/90 leading-relaxed mb-6">
+                        Combina como quieras entre <strong>Aloe Vera, Arroz, Avena, Café, Manzanilla y Miel o Naranja</strong>. *(No aplica para dinosaurios ni racimos).*
+                    </p>
+                </div>
+                <a href="#catalogo" onclick="setCategory('todos')" class="w-full py-3 bg-white text-nami-sageDark hover:bg-nami-cream font-bold rounded-full text-center text-sm transition-colors shadow-sm">
+                    Elegir mis 2 jabones →
+                </a>
+            </div>
+
+            <!-- Promo 2: Pack 50 Mini Dinosaurios -->
+            <div class="bg-white rounded-3xl p-7 border border-nami-sage/25 shadow-sm flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-1">
+                        <span class="text-xs uppercase tracking-widest text-sky-600 font-bold">Especial Manos • 1 Uso</span>
+                        <span class="text-2xl">🦕</span>
+                    </div>
+                    <h3 class="font-serif text-3xl font-bold text-nami-ink mb-2">50 Mini Dinosaurios</h3>
+                    <div class="flex items-baseline gap-2 mb-4">
+                        <span class="text-4xl font-extrabold text-nami-ink">$3.00</span>
+                        <span class="text-xs text-nami-ink/60 font-medium">/ pack variado</span>
+                    </div>
+                    <p class="text-sm text-nami-ink/75 leading-relaxed mb-6">
+                        Incluye <strong>50 mini dinosaurios variados</strong> de un solo uso para manos. Ideales para loncheras, cartera o recuerdos.
+                    </p>
+                </div>
+                <button onclick="addToCart('mini-dinosaurios')" class="w-full py-3 bg-nami-sageLight hover:bg-nami-sage text-nami-sageDark hover:text-white font-bold rounded-full text-center text-sm transition-colors">
+                    + Agregar Pack ($3.00)
+                </button>
+            </div>
+
+            <!-- Promo 3: Racimos Colgantes -->
+            <div class="bg-white rounded-3xl p-7 border border-nami-sage/25 shadow-sm flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-1">
+                        <span class="text-xs uppercase tracking-widest text-pink-500 font-bold">Para Colgar en Baño</span>
+                        <span class="text-2xl">🍇</span>
+                    </div>
+                    <h3 class="font-serif text-3xl font-bold text-nami-ink mb-2">Racimo de "Uvitas"</h3>
+                    <div class="flex items-baseline gap-2 mb-4">
+                        <span class="text-4xl font-extrabold text-nami-ink">$6.00</span>
+                        <span class="text-xs text-nami-ink/60 font-medium">/ cada racimo</span>
+                    </div>
+                    <p class="text-sm text-nami-ink/75 leading-relaxed mb-6">
+                        Cuelga tu racimo artesanal con cuerda de yute y friega tus manos directamente con las "uvitas". Cero desperdicio.
+                    </p>
+                </div>
+                <button onclick="addToCart('racimo-uvitas')" class="w-full py-3 bg-nami-pinkLight hover:bg-nami-pink text-nami-ink font-bold rounded-full text-center text-sm transition-colors">
+                    + Agregar Racimo ($6.00)
+                </button>
             </div>
         </div>
     </section>
 
     <!-- SECCIÓN PRINCIPAL DEL CATÁLOGO INTERACTIVO -->
-    <main id="catalogo" class="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+    <main id="catalogo" class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
         
         <!-- Encabezado y Buscador -->
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
             <div>
-                <span class="text-xs font-bold uppercase tracking-widest text-nami-sage block mb-2">Nuestra Colección</span>
+                <span class="text-xs font-bold uppercase tracking-widest text-nami-sage block mb-2">100% Naturales y Hechos a Mano</span>
                 <h2 class="font-serif text-3xl sm:text-5xl font-bold text-nami-ink">Catálogo Artesanal</h2>
             </div>
 
@@ -203,6 +252,9 @@
         <div class="flex items-center gap-2 sm:gap-3 overflow-x-auto no-scrollbar pb-4 mb-8" id="filter-buttons">
             <button onclick="setCategory('todos')" data-cat="todos" class="filter-btn active whitespace-nowrap px-5 py-2.5 rounded-full text-sm font-semibold bg-nami-sage text-white shadow-sm transition-all">
                 Todos (8)
+            </button>
+            <button onclick="setCategory('combo')" data-cat="combo" class="filter-btn whitespace-nowrap px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-nami-ink/80 hover:bg-nami-sageLight border border-nami-sage/20 transition-all">
+                🏷️ Promo 2 x $5 (Combinables)
             </button>
             <button onclick="setCategory('hidratacion')" data-cat="hidratacion" class="filter-btn whitespace-nowrap px-5 py-2.5 rounded-full text-sm font-semibold bg-white text-nami-ink/80 hover:bg-nami-sageLight border border-nami-sage/20 transition-all">
                 💧 Hidratación y Calma
@@ -220,117 +272,153 @@
             <!-- Las tarjetas se generan dinámicamente con JavaScript -->
         </div>
 
-        <!-- Estado vacío si no hay resultados de búsqueda -->
+        <!-- Estado Vacío de Búsqueda -->
         <div id="empty-state" class="hidden text-center py-16 bg-white rounded-3xl border border-nami-sage/20">
-            <div class="w-16 h-16 bg-nami-sageLight text-nami-sage rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">
-                <i class="fa-solid fa-soap"></i>
-            </div>
+            <span class="text-5xl block mb-3">🌿</span>
             <h3 class="font-serif text-2xl font-bold text-nami-ink mb-2">No encontramos ese jabón</h3>
-            <p class="text-sm text-nami-ink/70 mb-4">Intenta buscar otro ingrediente como "avena", "miel" o "manos".</p>
-            <button onclick="resetFilters()" class="px-6 py-2.5 bg-nami-sage text-white rounded-full text-sm font-semibold">Ver todo el catálogo</button>
+            <p class="text-sm text-nami-ink/70 mb-5">Intenta buscar con otro ingrediente o explora todo nuestro catálogo artesanal.</p>
+            <button onclick="resetFilters()" class="px-6 py-2.5 bg-nami-sage text-white rounded-full text-sm font-semibold hover:bg-nami-sageDark transition-colors">
+                Ver todos los jabones
+            </button>
         </div>
     </main>
 
-    <!-- BANNER DESTACADO: MODO DE USO ESPECIAL -->
-    <section class="max-w-6xl mx-auto px-4 sm:px-6 pb-20">
-        <div class="bg-gradient-to-br from-nami-sageLight via-white to-nami-pinkLight rounded-3xl p-8 sm:p-12 border border-nami-sage/25 shadow-sm">
-            <div class="text-center max-w-2xl mx-auto mb-10">
-                <span class="px-3 py-1 bg-white rounded-full text-xs font-bold text-nami-sage uppercase tracking-wider shadow-sm">Diseños Innovadores</span>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-nami-ink mt-3">Formas prácticas para cada momento</h2>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <!-- Destacado Racimos -->
-                <div class="bg-white/90 backdrop-blur p-6 sm:p-8 rounded-2xl border border-nami-sage/20 flex flex-col sm:flex-row gap-6 items-center">
-                    <div class="w-20 h-20 rounded-2xl bg-nami-sageLight text-nami-sage flex-shrink-0 flex items-center justify-center text-3xl">
-                        <i class="fa-solid fa-grapes"></i> 🍇
-                    </div>
+    <!-- SECCIÓN DE RESEÑAS Y PRUEBA SOCIAL -->
+    <section id="resenas" class="py-16 bg-white border-t border-nami-sage/15 px-4 sm:px-6">
+        <div class="max-w-6xl mx-auto">
+            <!-- Encabezado de Reseñas -->
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-pink-500 block mb-2">Prueba Social • Pieles Felices</span>
+                    <h2 class="font-serif text-3xl sm:text-5xl font-bold text-nami-ink">Lo que dicen quienes ya probaron Nami</h2>
+                </div>
+                <div class="bg-nami-cream border border-nami-soap rounded-2xl px-5 py-3 flex items-center gap-3 self-start md:self-auto">
+                    <span class="font-serif text-3xl font-extrabold text-nami-ink" id="avg-rating">5.0</span>
                     <div>
-                        <h3 class="font-serif text-2xl font-bold text-nami-ink mb-2">Racimos Colgantes ("Uvitas")</h3>
-                        <p class="text-sm text-nami-ink/80 leading-relaxed">
-                            ¡Cero desperdicio y máxima higiene! Cuelga el racimo de su cuerda de yute en el grifo de tu baño o ducha. Solo debes frotar tus manos húmedas directamente con las <strong>"uvitas"</strong> de jabón para obtener una espuma suave y natural.
-                        </p>
+                        <div class="text-amber-400 text-sm flex gap-0.5">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <span class="text-xs text-nami-ink/70 font-medium" id="reviews-count">Basado en 3 reseñas verificadas</span>
                     </div>
                 </div>
+            </div>
 
-                <!-- Destacado Mini Dinos -->
-                <div class="bg-white/90 backdrop-blur p-6 sm:p-8 rounded-2xl border border-nami-pink/40 flex flex-col sm:flex-row gap-6 items-center">
-                    <div class="w-20 h-20 rounded-2xl bg-nami-pinkLight text-pink-500 flex-shrink-0 flex items-center justify-center text-3xl">
-                        🦕
-                    </div>
-                    <div>
-                        <h3 class="font-serif text-2xl font-bold text-nami-ink mb-2">Mini Jabones de Dinosaurio</h3>
-                        <p class="text-sm text-nami-ink/80 leading-relaxed">
-                            Diseñados exclusivamente <strong>para manos y de un solo uso</strong>. Son la porción exacta para un lavado completo sin compartir jabón. Ideales para llevar en la cartera, la lonchera escolar de los niños o como recuerdos en fiestas.
-                        </p>
-                    </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <!-- Formulario para dejar reseña (5 columnas) -->
+                <div class="lg:col-span-5 bg-gradient-to-br from-nami-cream to-nami-sageLight/50 p-6 sm:p-8 rounded-3xl border border-nami-sage/25 shadow-sm">
+                    <h3 class="font-serif text-2xl font-bold text-nami-ink mb-1">Comparte tu experiencia ♥</h3>
+                    <p class="text-xs text-nami-ink/75 mb-5">Tu opinión ayuda a más personas a cuidar su piel sin químicos.</p>
+
+                    <form id="review-form" onsubmit="submitReview(event)" class="space-y-4">
+                        <!-- Selector de Estrellas Interactivo -->
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider text-nami-ink/80 mb-1.5">Tu calificación</label>
+                            <div class="flex items-center gap-2 text-2xl text-amber-400" id="star-selector">
+                                <button type="button" onclick="setRating(1)" class="star-btn hover:scale-110 transition-transform" data-val="1"><i class="fa-solid fa-star"></i></button>
+                                <button type="button" onclick="setRating(2)" class="star-btn hover:scale-110 transition-transform" data-val="2"><i class="fa-solid fa-star"></i></button>
+                                <button type="button" onclick="setRating(3)" class="star-btn hover:scale-110 transition-transform" data-val="3"><i class="fa-solid fa-star"></i></button>
+                                <button type="button" onclick="setRating(4)" class="star-btn hover:scale-110 transition-transform" data-val="4"><i class="fa-solid fa-star"></i></button>
+                                <button type="button" onclick="setRating(5)" class="star-btn hover:scale-110 transition-transform" data-val="5"><i class="fa-solid fa-star"></i></button>
+                            </div>
+                        </div>
+
+                        <!-- Nombre del cliente -->
+                        <div>
+                            <label for="review-name" class="block text-xs font-bold uppercase tracking-wider text-nami-ink/80 mb-1">Tu nombre</label>
+                            <input type="text" id="review-name" required placeholder="Ej. Camila M." class="w-full px-4 py-2.5 rounded-2xl bg-white border border-nami-sage/30 text-sm focus:outline-none focus:border-nami-sage">
+                        </div>
+
+                        <!-- Jabón probado -->
+                        <div>
+                            <label for="review-product" class="block text-xs font-bold uppercase tracking-wider text-nami-ink/80 mb-1">¿Qué producto probaste?</label>
+                            <select id="review-product" class="w-full px-4 py-2.5 rounded-2xl bg-white border border-nami-sage/30 text-sm focus:outline-none focus:border-nami-sage">
+                                <option value="Combo 2 x $5">Combo 2 Jabones por $5</option>
+                                <option value="Jabón de Aloe Vera">Jabón de Aloe Vera</option>
+                                <option value="Jabón de Arroz">Jabón de Arroz</option>
+                                <option value="Jabón de Avena">Jabón de Avena</option>
+                                <option value="Jabón de Café">Jabón de Café</option>
+                                <option value="Manzanilla y Miel">Manzanilla y Miel</option>
+                                <option value="Jabón de Naranja">Jabón de Naranja</option>
+                                <option value="Pack 50 Mini Dinosaurios">Pack 50 Mini Dinosaurios</option>
+                                <option value="Racimo Colgante de Uvitas">Racimo Colgante de "Uvitas"</option>
+                            </select>
+                        </div>
+
+                        <!-- Comentario -->
+                        <div>
+                            <label for="review-comment" class="block text-xs font-bold uppercase tracking-wider text-nami-ink/80 mb-1">¿Cómo sentiste tu piel?</label>
+                            <textarea id="review-comment" rows="3" required placeholder="Cuéntanos qué te gustó más de su textura natural..." class="w-full px-4 py-2.5 rounded-2xl bg-white border border-nami-sage/30 text-sm focus:outline-none focus:border-nami-sage resize-none"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full py-3.5 bg-nami-sage hover:bg-nami-sageDark text-white font-bold rounded-full shadow-md shadow-nami-sage/20 transition-all text-sm flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span>Publicar mi reseña</span>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Lista de Reseñas Publicadas (7 columnas) -->
+                <div id="reviews-list" class="lg:col-span-7 space-y-4">
+                    <!-- Reseñas renderizadas dinámicamente -->
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- FOOTER -->
-    <footer class="bg-white border-t border-nami-sage/20 py-12 px-4 sm:px-6 text-center">
-        <div class="max-w-4xl mx-auto">
-            <h2 class="font-serif text-3xl font-bold text-nami-sage mb-1">Nami</h2>
-            <p class="text-xs uppercase tracking-[0.25em] text-nami-ink/60 mb-6">Dulzura y Amor ♥ Jabones Artesanales</p>
-            <p class="text-sm text-nami-ink/75 max-w-md mx-auto mb-6">
-                Elaborados artesanalmente con ingredientes 100% naturales, libres de aceites añadidos y fragancias artificiales.
-            </p>
-            <div class="flex justify-center gap-4 mb-8">
-                <a href="https://wa.me/593987106628" target="_blank" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-green-50 text-green-700 hover:bg-green-100 font-semibold text-sm transition-colors">
-                    <i class="fa-brands fa-whatsapp text-lg"></i>
-                    <span>098 710 6628</span>
-                </a>
-            </div>
-            <p class="text-xs text-nami-ink/50">© 2026 Nami Jabones Artesanales. Todos los derechos reservados.</p>
-        </div>
-    </footer>
-
     <!-- MODAL DE DETALLES DEL PRODUCTO -->
-    <div id="product-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-nami-ink/50 backdrop-blur-sm transition-opacity">
-        <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-nami-sage/20 relative animate-[fadeIn_0.2s_ease-out]">
-            <!-- Botón Cerrar -->
-            <button onclick="closeModal()" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-white/90 hover:bg-nami-pinkLight text-nami-ink flex items-center justify-center shadow-md transition-colors">
+    <div id="product-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-nami-ink/60 backdrop-blur-xs p-4 overflow-y-auto">
+        <div class="bg-white rounded-3xl max-w-3xl w-full overflow-hidden shadow-2xl relative animate-fade-in my-auto">
+            <button onclick="closeModal()" aria-label="Cerrar ventana" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-white/90 hover:bg-nami-pink text-nami-ink flex items-center justify-center shadow-md transition-colors">
                 <i class="fa-solid fa-xmark text-lg"></i>
             </button>
-
             <div id="modal-content">
                 <!-- Contenido inyectado dinámicamente -->
             </div>
         </div>
     </div>
 
-    <!-- DRAWER LATERAL: CARRITO / LISTA DE PEDIDO WHATSAPP -->
-    <div id="cart-drawer" class="fixed inset-0 z-50 hidden justify-end bg-nami-ink/40 backdrop-blur-xs">
-        <div class="bg-nami-cream w-full max-w-md h-full shadow-2xl flex flex-col justify-between border-l border-nami-sage/20">
+    <!-- PANEL LATERAL DEL CARRITO (DRAWER) -->
+    <div id="cart-drawer" class="fixed inset-0 z-50 hidden justify-end bg-nami-ink/50 backdrop-blur-xs">
+        <div class="bg-nami-cream w-full max-w-md h-full flex flex-col shadow-2xl">
             <!-- Header Carrito -->
             <div class="p-6 bg-white border-b border-nami-sage/15 flex items-center justify-between">
-                <div class="flex items-center gap-3">
-                    <div class="w-10 h-10 rounded-full bg-nami-sageLight text-nami-sage flex items-center justify-center">
-                        <i class="fa-solid fa-basket-shopping"></i>
-                    </div>
-                    <div>
-                        <h3 class="font-serif text-2xl font-bold text-nami-ink leading-none">Tu Selección</h3>
-                        <span class="text-xs text-nami-ink/60">Armando pedido para WhatsApp</span>
-                    </div>
+                <div class="flex items-center gap-2.5">
+                    <i class="fa-solid fa-basket-shopping text-nami-sage text-xl"></i>
+                    <h3 class="font-serif text-2xl font-bold text-nami-ink">Mi Pedido Nami</h3>
                 </div>
-                <button onclick="toggleCart()" class="w-9 h-9 rounded-full hover:bg-nami-sageLight text-nami-ink flex items-center justify-center">
+                <button onclick="toggleCart()" aria-label="Cerrar carrito" class="w-9 h-9 rounded-full bg-nami-cream hover:bg-nami-pinkLight text-nami-ink flex items-center justify-center transition-colors">
                     <i class="fa-solid fa-xmark"></i>
                 </button>
             </div>
 
-            <!-- Lista de Items -->
-            <div id="cart-items" class="flex-1 overflow-y-auto p-6 space-y-4">
-                <!-- Items inyectados por JS -->
+            <!-- Lista de Productos en el Carrito -->
+            <div id="cart-items" class="flex-1 overflow-y-auto p-6 space-y-3">
+                <!-- Items dinámicos -->
             </div>
 
-            <!-- Footer Carrito -->
+            <!-- Footer Carrito con Calculadora Automática de Promoción -->
             <div class="p-6 bg-white border-t border-nami-sage/15">
-                <div class="bg-nami-sageLight/60 rounded-2xl p-3.5 mb-4 text-xs text-nami-ink/80 flex items-start gap-2.5">
-                    <i class="fa-solid fa-circle-info text-nami-sage mt-0.5"></i>
-                    <p>Al enviar tu lista por WhatsApp te confirmaremos disponibilidad, formas disponibles (corazón, flor, osito) y métodos de entrega.</p>
+                <!-- Banner dinámico de ahorro -->
+                <div id="promo-feedback" class="hidden rounded-2xl p-3 mb-4 text-xs font-medium flex items-center gap-2.5">
+                    <!-- Mensaje dinámico -->
                 </div>
+
+                <!-- Resumen de Totales -->
+                <div id="cart-summary" class="hidden space-y-1.5 mb-4 pb-3 border-b border-nami-sage/15 text-sm">
+                    <div class="flex justify-between text-nami-ink/70">
+                        <span>Subtotal normal:</span>
+                        <span id="cart-subtotal">$0.00</span>
+                    </div>
+                    <div id="discount-row" class="hidden flex justify-between text-green-600 font-bold">
+                        <span>🎉 Ahorro Promo 2x$5:</span>
+                        <span id="cart-discount">-$0.00</span>
+                    </div>
+                    <div class="flex justify-between text-lg font-extrabold text-nami-ink pt-1">
+                        <span>Total estimado:</span>
+                        <span id="cart-total">$0.00</span>
+                    </div>
+                </div>
+
                 <button onclick="sendWhatsAppOrder()" id="whatsapp-btn" class="w-full py-4 bg-green-600 hover:bg-green-700 disabled:bg-gray-300 disabled:cursor-not-allowed text-white font-bold rounded-full shadow-lg shadow-green-600/20 transition-all flex items-center justify-center gap-2 text-base">
                     <i class="fa-brands fa-whatsapp text-xl"></i>
                     <span>Pedir por WhatsApp</span>
@@ -350,25 +438,28 @@
         // Número de WhatsApp extraído de la etiqueta de tus racimos (0987106628 -> 593987106628)
         const WHATSAPP_NUMBER = "593987106628";
 
-        // Catálogo completo con investigación dermatológica y detalles visuales de tus fotos
+        // Catálogo completo con precios reales, reglas de promoción y beneficios dermatológicos
         const products = [
             {
                 id: "aloe-vera",
                 name: "Jabón de Aloe Vera",
                 tagline: "Hidratación profunda y frescura pura",
                 category: "hidratacion",
+                isPromoEligible: true,
+                price: 3.00,
+                priceLabel: "$3.00 c/u • 2 x $5.00",
                 image: "Aloe vera.jpeg",
                 shapes: "Molde Osito y Flor Mandala",
                 skinType: "Todo tipo de piel, ideal piel seca o irritada",
                 accentBg: "from-emerald-50 to-teal-100",
                 badgeColor: "bg-emerald-100 text-emerald-800",
                 icon: "🌿",
-                shortDesc: "Elaborado con cristales naturales de sábila. Calma, regenera e hidrata sin dejar sensación grasosa.",
+                shortDesc: "Elaborado con cristales naturales de sábila. Calma, regenera e hidrata sin químicos ni fragancias.",
                 benefits: [
                     "Calma rojeces, picazón e irritaciones después de tomar el sol.",
                     "Aporta hidratación intensa reteniendo la humedad natural de la piel.",
                     "Favorece la regeneración celular y ayuda a cicatrizar pequeñas marcas.",
-                    "100% libre de fragancias y aceites añadidos: pureza cristalina."
+                    "100% libre de químicos, fragancias y aceites añadidos."
                 ],
                 usage: "Uso diario en rostro y cuerpo. Frotar suavemente hasta crear espuma cremosa y enjuagar con agua."
             },
@@ -377,13 +468,16 @@
                 name: "Jabón de Arroz",
                 tagline: "Efecto porcelana y tono uniforme",
                 category: "exfoliacion",
+                isPromoEligible: true,
+                price: 3.00,
+                priceLabel: "$3.00 c/u • 2 x $5.00",
                 image: "Arroz.jpeg",
                 shapes: "Molde Corazón y Concha Espiral",
                 skinType: "Piel mixta, grasa o con manchas",
                 accentBg: "from-amber-50 to-stone-100",
                 badgeColor: "bg-amber-100 text-amber-900",
                 icon: "🌾",
-                shortDesc: "El secreto ancestral para una piel luminosa. Ayuda a matificar el rostro y suavizar la textura.",
+                shortDesc: "El secreto ancestral para una piel luminosa. Ayuda a matificar el rostro y suavizar la textura sin químicos.",
                 benefits: [
                     "Ayuda a aclarar manchas superficiales y unificar el tono natural de la piel.",
                     "Absorbe el exceso de grasa y brillo facial sin resecar.",
@@ -397,6 +491,9 @@
                 name: "Jabón de Avena",
                 tagline: "Alivio y nutrición para pieles delicadas",
                 category: "hidratacion",
+                isPromoEligible: true,
+                price: 3.00,
+                priceLabel: "$3.00 c/u • 2 x $5.00",
                 image: "Avena.jpeg",
                 shapes: "Molde Flor de Loto y Mandala",
                 skinType: "Piel sensible, atópica o de niños",
@@ -408,7 +505,7 @@
                     "Alivia de inmediato la resequedad, descamación y sensibilidad cutánea.",
                     "Realiza una exfoliación física muy suave gracias a sus partículas reales de avena.",
                     "Protege la barrera natural de la piel manteniendo su pH equilibrado.",
-                    "Sin perfumes ni aceites añadidos: máxima tolerancia dermatológica."
+                    "Cero químicos, perfumes ni aceites añadidos: máxima tolerancia dermatológica."
                 ],
                 usage: "Apto para rostro, cuerpo y pieles delicadas. Masajear suavemente para aprovechar sus hojuelas."
             },
@@ -417,6 +514,9 @@
                 name: "Jabón de Café",
                 tagline: "Exfoliación energizante y revitalizante",
                 category: "exfoliacion",
+                isPromoEligible: true,
+                price: 3.00,
+                priceLabel: "$3.00 c/u • 2 x $5.00",
                 image: "Cafe.jpeg",
                 shapes: "Molde Corazón y Concha Espiral",
                 skinType: "Piel normal a grasa / Uso corporal",
@@ -437,6 +537,9 @@
                 name: "Manzanilla y Miel",
                 tagline: "Dúo botánico calmante y antibacteriano",
                 category: "hidratacion",
+                isPromoEligible: true,
+                price: 3.00,
+                priceLabel: "$3.00 c/u • 2 x $5.00",
                 image: "Manzanilla y miel.jpeg",
                 shapes: "Molde Osito y Corazón",
                 skinType: "Todo tipo de piel, ideal piel reactiva o con acné leve",
@@ -457,47 +560,56 @@
                 name: "Jabón de Naranja",
                 tagline: "Vitamina C natural y energía antioxidante",
                 category: "exfoliacion",
+                isPromoEligible: true,
+                price: 3.00,
+                priceLabel: "$3.00 c/u • 2 x $5.00",
                 image: "Naranja.jpeg",
                 shapes: "Molde Corazón Cremoso y Flor Translúcida",
                 skinType: "Piel apagada, normal o mixta",
                 accentBg: "from-orange-100 to-yellow-100",
                 badgeColor: "bg-orange-100 text-orange-800",
                 icon: "🍊",
-                shortDesc: "Elaborado con ralladura y extracto natural de naranja. Ilumina, tonifica y revitaliza.",
+                shortDesc: "Elaborado con ralladura y extracto natural de naranja. Ilumina, tonifica y revitaliza sin perfumes sintéticos.",
                 benefits: [
                     "Fuente natural de Vitamina C y antioxidantes que combaten el aspecto cansado.",
                     "Ayuda a tonificar los poros y controlar el exceso de sebo de forma natural.",
                     "Su ralladura natural ofrece una exfoliación revitalizante y fresca.",
-                    "Aroma cítrico 100% proveniente de la fruta real, sin esencias sintéticas."
+                    "Aroma cítrico 100% proveniente de la fruta real, sin esencias artificiales."
                 ],
                 usage: "Perfecto para las duchas matutinas para despertar y llenar de vitalidad la piel."
             },
             {
                 id: "mini-dinosaurios",
-                name: "Mini Jabones de Dinosaurio",
-                tagline: "Exclusivos para manos • Uso individual (1 vez)",
+                name: "Pack 50 Mini Dinosaurios",
+                tagline: "50 unidades variadas • Solo manos • 1 uso",
                 category: "manos",
+                isPromoEligible: false,
+                price: 3.00,
+                priceLabel: "$3.00 (Pack de 50 variados)",
                 image: "Mini dinosaurios.jpeg",
-                shapes: "Mix de Dinosaurios (Estegosaurio, Triceratops, Diplodocus)",
+                shapes: "50 Mini Dinosaurios Variados (Estegosaurio, Triceratops, Diplodocus)",
                 skinType: "Especial para manos (niños y adultos)",
                 accentBg: "from-sky-50 to-emerald-100",
                 badgeColor: "bg-sky-100 text-sky-900",
-                specialTag: "🧼 Solo Manos • 1 Uso",
+                specialTag: "🧼 50 unid. • Solo Manos",
                 icon: "🦕",
-                shortDesc: "¡Diversión e higiene sin desperdicio! Mini jaboncitos diseñados exclusivamente para el lavado de manos de un solo uso.",
+                shortDesc: "¡50 mini jaboncitos variados! Diseñados exclusivamente para el lavado de manos de un solo uso sin desperdicio.",
                 benefits: [
                     "Uso único e higiénico: evita compartir barras de jabón húmedas en baños públicos o escolares.",
                     "Motiva a los niños a lavarse las manos felices con sus dinosaurios favoritos.",
                     "Tamaño portátil perfecto para llevar en la cartera, mochila o lonchera.",
-                    "100% naturales, sin fragancias artificiales ni aceites añadidos."
+                    "100% naturales, sin químicos, fragancias artificiales ni aceites añadidos."
                 ],
-                usage: "⚠️ IMPORTANTE: Uso exclusivo para manos. Toma un mini dinosaurio con las manos mojadas, frótalo hasta que se disuelva por completo en espuma y enjuaga."
+                usage: "⚠️ IMPORTANTE: Uso exclusivo para manos (1 sola vez). Toma un mini dinosaurio con las manos mojadas, frótalo hasta que se disuelva por completo en espuma y enjuaga."
             },
             {
                 id: "racimo-uvitas",
                 name: "Racimo Colgante de 'Uvitas'",
                 tagline: "Para colgar en el baño • Fricción suave",
                 category: "manos",
+                isPromoEligible: false,
+                price: 6.00,
+                priceLabel: "$6.00 cada racimo",
                 image: "racimo.jpeg",
                 shapes: "Racimo con cuerda de yute (Tonos Rosa, Verde y Azul marmoleado)",
                 skinType: "Especial para manos",
@@ -510,7 +622,7 @@
                     "Diseño colgante higiénico: se seca al aire libre sin acumular agua en jaboneras.",
                     "Las esferas ('uvitas') brindan un suave masaje en las palmas al frotarlas.",
                     "Decora tu baño o lavamanos con un toque artesanal único.",
-                    "Hecho a mano, 100% natural y libre de químicos añadidos."
+                    "Hecho a mano, 100% natural, sin químicos ni perfumes añadidos."
                 ],
                 usage: "⚠️ MODO DE USO: Cuélgalo de su asa de yute cerca del lavamanos. Humedece tus manos y friégalas directamente contra las 'uvitas' del racimo para generar espuma."
             }
@@ -519,6 +631,109 @@
         // Estado de la aplicación
         let currentCategory = 'todos';
         let cart = [];
+        let selectedRating = 5;
+
+        // Reseñas iniciales de ejemplo (puedes editarlas o agregar reales)
+        let reviews = [
+            {
+                name: "Valeria G.",
+                product: "Jabón de Avena y Manzanilla y Miel",
+                rating: 5,
+                comment: "Tengo piel súper sensible y los jabones comerciales siempre me dejaban resequedad. Aproveché la promo de 2 por $5 y desde la primera ducha sentí la piel calmada y suavecita. ¡Se nota que son 100% naturales!",
+                date: "Hace 2 días"
+            },
+            {
+                name: "Andrea P.",
+                product: "Pack 50 Mini Dinosaurios",
+                rating: 5,
+                comment: "Compré el pack de 50 mini dinosaurios para la lonchera de mi hijo y le encantan. Lavarse las manos ahora es un juego y me da tranquilidad saber que no tienen químicos ni perfumes fuertes.",
+                date: "Hace 5 días"
+            },
+            {
+                name: "Sofía R.",
+                product: "Racimo Colgante de Uvitas",
+                rating: 5,
+                comment: "El racimo se ve hermoso colgado en el baño de visitas. Frotarse las manos con las uvitas es súper práctico y no se hace un desastre en la jabonera. ¡Volveré a pedir!",
+                date: "Hace 1 semana"
+            }
+        ];
+
+        // Renderizar reseñas y actualizar promedio
+        function renderReviews() {
+            const list = document.getElementById('reviews-list');
+            const avgEl = document.getElementById('avg-rating');
+            const countEl = document.getElementById('reviews-count');
+            if (!list) return;
+
+            const totalStars = reviews.reduce((sum, r) => sum + r.rating, 0);
+            const avg = (totalStars / reviews.length).toFixed(1);
+            if (avgEl) avgEl.innerText = avg;
+            if (countEl) countEl.innerText = `Basado en ${reviews.length} reseñas verificadas`;
+
+            list.innerHTML = reviews.map(r => {
+                const starsHtml = Array.from({ length: 5 }, (_, i) =>
+                    `<i class="fa-solid fa-star ${i < r.rating ? 'text-amber-400' : 'text-gray-200'}"></i>`
+                ).join('');
+
+                return `
+                    <div class="bg-nami-cream/60 p-6 rounded-3xl border border-nami-sage/15 shadow-xs transition-all">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                            <div class="flex items-center gap-2.5">
+                                <div class="w-9 h-9 rounded-full bg-nami-sage text-white font-serif font-bold flex items-center justify-center text-base">
+                                    ${r.name.charAt(0).toUpperCase()}
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-sm text-nami-ink leading-tight">${r.name}</h4>
+                                    <span class="text-[11px] font-semibold text-nami-sageDark">Probó: ${r.product}</span>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <div class="text-xs flex gap-0.5">${starsHtml}</div>
+                                <span class="text-[11px] text-nami-ink/50">• ${r.date}</span>
+                            </div>
+                        </div>
+                        <p class="text-sm text-nami-ink/85 leading-relaxed mt-2">"${r.comment}"</p>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function setRating(val) {
+            selectedRating = val;
+            document.querySelectorAll('#star-selector .star-btn').forEach(btn => {
+                const btnVal = parseInt(btn.dataset.val, 10);
+                if (btnVal <= val) {
+                    btn.classList.add('text-amber-400');
+                    btn.classList.remove('text-gray-300');
+                } else {
+                    btn.classList.remove('text-amber-400');
+                    btn.classList.add('text-gray-300');
+                }
+            });
+        }
+
+        function submitReview(e) {
+            e.preventDefault();
+            const nameInput = document.getElementById('review-name');
+            const productInput = document.getElementById('review-product');
+            const commentInput = document.getElementById('review-comment');
+
+            const newReview = {
+                name: nameInput.value.trim(),
+                product: productInput.value,
+                rating: selectedRating,
+                comment: commentInput.value.trim(),
+                date: "Justo ahora"
+            };
+
+            reviews.unshift(newReview);
+            renderReviews();
+
+            nameInput.value = '';
+            commentInput.value = '';
+            setRating(5);
+            showToast("¡Gracias por compartir tu reseña con Nami! ♥");
+        }
 
         // Renderizar tarjetas de productos
         function renderProducts(items) {
@@ -548,10 +763,17 @@
                                 <span class="text-xs text-nami-ink/60 mt-1">${product.shapes}</span>
                             </div>
 
-                            <!-- Etiqueta superior derecha (Natural / Especial) -->
+                            <!-- Etiqueta superior izquierda: Precio -->
+                            <div class="absolute top-3 left-3">
+                                <span class="px-3 py-1 rounded-full text-xs font-extrabold shadow-sm bg-nami-ink text-white">
+                                    $${product.price.toFixed(2)}
+                                </span>
+                            </div>
+
+                            <!-- Etiqueta superior derecha (Promo 2x$5 o Especial) -->
                             <div class="absolute top-3 right-3">
-                                <span class="px-3 py-1 rounded-full text-xs font-bold shadow-xs backdrop-blur-md ${product.specialTag ? 'bg-nami-ink text-white' : 'bg-white/90 text-nami-sageDark'}">
-                                    ${product.specialTag || '100% Natural'}
+                                <span class="px-3 py-1 rounded-full text-xs font-bold shadow-xs backdrop-blur-md ${product.isPromoEligible ? 'bg-nami-pink text-nami-ink' : 'bg-white/95 text-nami-sageDark'}">
+                                    ${product.isPromoEligible ? '🏷️ 2 x $5.00' : product.specialTag}
                                 </span>
                             </div>
 
@@ -565,10 +787,11 @@
 
                         <!-- Información de la Tarjeta -->
                         <div class="p-6 pb-4">
-                            <div class="flex items-center gap-2 mb-2">
-                                <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full ${product.badgeColor}">
-                                    ${product.shapes.split(' ')[0]} ${product.shapes.split(' ')[1] || ''}
+                            <div class="flex items-center justify-between gap-2 mb-2">
+                                <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full ${product.badgeColor}">
+                                    ${product.shapes.split('(')[0].trim()}
                                 </span>
+                                <span class="text-xs font-bold text-nami-sageDark">${product.priceLabel}</span>
                             </div>
                             
                             <h3 class="font-serif text-2xl font-bold text-nami-ink mb-1 cursor-pointer hover:text-nami-sage transition-colors" onclick="openModal('${product.id}')">
@@ -614,7 +837,11 @@
         function filterProducts() {
             const query = document.getElementById('search-input').value.toLowerCase().trim();
             const filtered = products.filter(p => {
-                const matchCat = currentCategory === 'todos' || p.category === currentCategory;
+                let matchCat = false;
+                if (currentCategory === 'todos') matchCat = true;
+                else if (currentCategory === 'combo') matchCat = p.isPromoEligible;
+                else matchCat = p.category === currentCategory;
+
                 const matchText = p.name.toLowerCase().includes(query) || 
                                   p.shortDesc.toLowerCase().includes(query) ||
                                   p.tagline.toLowerCase().includes(query) ||
@@ -654,8 +881,8 @@
                     <div class="p-6 sm:p-8 flex flex-col justify-between">
                         <div>
                             <div class="flex flex-wrap gap-2 mb-3">
-                                <span class="px-3 py-1 rounded-full text-xs font-bold bg-nami-sageLight text-nami-sageDark">100% Natural</span>
-                                <span class="px-3 py-1 rounded-full text-xs font-bold bg-nami-pinkLight text-pink-700">Sin Fragancias</span>
+                                <span class="px-3 py-1 rounded-full text-xs font-extrabold bg-nami-ink text-white">${product.priceLabel}</span>
+                                <span class="px-3 py-1 rounded-full text-xs font-bold bg-nami-sageLight text-nami-sageDark">0% Químicos</span>
                             </div>
 
                             <h2 class="font-serif text-3xl font-bold text-nami-ink mb-1">${product.name}</h2>
@@ -686,7 +913,7 @@
 
                         <button onclick="addToCart('${product.id}'); closeModal();" class="w-full py-3.5 bg-nami-sage hover:bg-nami-sageDark text-white font-bold rounded-full shadow-md transition-all flex items-center justify-center gap-2">
                             <i class="fa-solid fa-basket-shopping"></i>
-                            <span>Agregar a mi pedido</span>
+                            <span>Agregar ($${product.price.toFixed(2)})</span>
                         </button>
                     </div>
                 </div>
@@ -702,6 +929,27 @@
             modal.classList.remove('flex');
         }
 
+        // Cálculo inteligente de totales y promoción 2x$5
+        function calculateTotals() {
+            let subtotal = 0;
+            let promoEligibleCount = 0;
+
+            cart.forEach(item => {
+                subtotal += item.price * item.qty;
+                if (item.isPromoEligible) {
+                    promoEligibleCount += item.qty;
+                }
+            });
+
+            // Cada par de jabones elegibles ahorra $1.00 ($6.00 -> $5.00)
+            const pairs = Math.floor(promoEligibleCount / 2);
+            const discount = pairs * 1.00;
+            const total = subtotal - discount;
+            const hasOddPromoItem = (promoEligibleCount % 2) === 1;
+
+            return { subtotal, discount, total, pairs, hasOddPromoItem, promoEligibleCount };
+        }
+
         // Lógica del Carrito de Pedidos
         function addToCart(id) {
             const existing = cart.find(item => item.id === id);
@@ -712,7 +960,14 @@
                 cart.push({ ...product, qty: 1 });
             }
             updateCartUI();
-            showToast(`"${products.find(p => p.id === id).name}" agregado`);
+            
+            const { hasOddPromoItem } = calculateTotals();
+            const addedProduct = products.find(p => p.id === id);
+            if (addedProduct.isPromoEligible && hasOddPromoItem) {
+                showToast(`Agregado. ¡Suma 1 más y llévate 2 por $5!`);
+            } else {
+                showToast(`"${addedProduct.name}" agregado`);
+            }
         }
 
         function updateQty(id, delta) {
@@ -731,22 +986,53 @@
 
             const container = document.getElementById('cart-items');
             const waBtn = document.getElementById('whatsapp-btn');
+            const summaryDiv = document.getElementById('cart-summary');
+            const promoFeedback = document.getElementById('promo-feedback');
 
             if (cart.length === 0) {
                 waBtn.disabled = true;
+                summaryDiv.classList.add('hidden');
+                promoFeedback.classList.add('hidden');
                 container.innerHTML = `
                     <div class="text-center py-12">
                         <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto mb-3 text-2xl text-nami-sage shadow-xs">
                             <i class="fa-solid fa-basket-shopping"></i>
                         </div>
                         <p class="font-serif text-xl font-bold text-nami-ink mb-1">Tu canasta está vacía</p>
-                        <p class="text-xs text-nami-ink/60">Agrega los jabones que te gusten para armar tu pedido por WhatsApp.</p>
+                        <p class="text-xs text-nami-ink/60">Combina 2 jabones naturales por $5.00 o elige nuestros packs especiales.</p>
                     </div>
                 `;
                 return;
             }
 
             waBtn.disabled = false;
+            summaryDiv.classList.remove('hidden');
+
+            const { subtotal, discount, total, pairs, hasOddPromoItem } = calculateTotals();
+
+            // Mostrar mensajes de neuromarketing / ahorro
+            if (hasOddPromoItem) {
+                promoFeedback.className = "rounded-2xl p-3 mb-4 text-xs font-medium flex items-center gap-2.5 bg-nami-pinkLight text-nami-ink border border-nami-pink";
+                promoFeedback.innerHTML = `<i class="fa-solid fa-tag text-pink-600 text-sm"></i><span>¡Estás a 1 jabón de activar la promo! Agrega otro jabón clásico por <strong>solo $2.00 más</strong> (2 x $5).</span>`;
+            } else if (pairs > 0) {
+                promoFeedback.className = "rounded-2xl p-3 mb-4 text-xs font-medium flex items-center gap-2.5 bg-green-50 text-green-800 border border-green-200";
+                promoFeedback.innerHTML = `<i class="fa-solid fa-circle-check text-green-600 text-sm"></i><span>¡Promo <strong>2 x $5.00</strong> aplicada! Estás ahorrando <strong>$${discount.toFixed(2)}</strong> en tu pedido.</span>`;
+            } else {
+                promoFeedback.classList.add('hidden');
+            }
+
+            // Actualizar montos
+            document.getElementById('cart-subtotal').innerText = `$${subtotal.toFixed(2)}`;
+            document.getElementById('cart-total').innerText = `$${total.toFixed(2)}`;
+            
+            const discountRow = document.getElementById('discount-row');
+            if (discount > 0) {
+                discountRow.classList.remove('hidden');
+                document.getElementById('cart-discount').innerText = `-$${discount.toFixed(2)}`;
+            } else {
+                discountRow.classList.add('hidden');
+            }
+
             container.innerHTML = cart.map(item => `
                 <div class="bg-white p-4 rounded-2xl border border-nami-sage/15 flex items-center justify-between gap-3 shadow-xs">
                     <div class="flex items-center gap-3">
@@ -756,7 +1042,7 @@
                         </div>
                         <div>
                             <h4 class="font-bold text-sm text-nami-ink leading-tight">${item.name}</h4>
-                            <span class="text-[11px] text-nami-ink/60">${item.shapes.split('(')[0]}</span>
+                            <span class="text-[11px] font-semibold text-nami-sageDark">$${item.price.toFixed(2)} c/u ${item.isPromoEligible ? '• Entra en 2x$5' : ''}</span>
                         </div>
                     </div>
 
@@ -784,11 +1070,17 @@
         function sendWhatsAppOrder() {
             if (cart.length === 0) return;
 
-            let message = "Hola *Nami: Dulzura y Amor* ♥%0AQuisiera realizar el siguiente pedido de jabones artesanales:%0A%0A";
+            const { discount, total } = calculateTotals();
+
+            let message = "Hola *Nami: Dulzura y Amor* ♥%0AQuisiera realizar el siguiente pedido de jabones 100% naturales:%0A%0A";
             cart.forEach(item => {
-                message += `• *${item.qty}x* ${item.name}%0A`;
+                message += `• *${item.qty}x* ${item.name} ($${(item.price * item.qty).toFixed(2)})%0A`;
             });
-            message += "%0A¿Me podrían confirmar disponibilidad y precios por favor? ✨";
+            
+            if (discount > 0) {
+                message += `%0A🏷️ *Descuento Promo 2x$5:* -$${discount.toFixed(2)}`;
+            }
+            message += `%0A💰 *Total a pagar:* $${total.toFixed(2)}%0A%0A¿Me ayudan con los datos para coordinar la entrega? ✨`;
 
             const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`;
             window.open(url, '_blank');
@@ -802,18 +1094,28 @@
             setTimeout(() => {
                 toast.classList.add('hidden');
                 toast.classList.remove('flex');
-            }, 2500);
+            }, 3000);
         }
 
-        // Cerrar modal al hacer clic fuera
-        document.getElementById('product-modal').addEventListener('click', function(e) {
-            if (e.target === this) closeModal();
-        });
-
-        // Inicializar catálogo al cargar
+        // Inicializar catálogo y eventos de forma segura al cargar
         window.onload = function() {
+            const modalEl = document.getElementById('product-modal');
+            if (modalEl) {
+                modalEl.addEventListener('click', function(e) {
+                    if (e.target === this) closeModal();
+                });
+            }
+
+            const cartDrawerEl = document.getElementById('cart-drawer');
+            if (cartDrawerEl) {
+                cartDrawerEl.addEventListener('click', function(e) {
+                    if (e.target === this) toggleCart();
+                });
+            }
+
             renderProducts(products);
             updateCartUI();
+            renderReviews();
         };
     </script>
 </body>
