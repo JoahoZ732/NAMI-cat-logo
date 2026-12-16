@@ -1,4 +1,75 @@
-<!-- ... existing code ... -->
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nami • Dulzura y Amor | Catálogo de Jabones 100% Naturales</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Cormorant Garamond (Elegante/Artesanal) & Plus Jakarta Sans (Moderna/Legible) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome para Iconografía -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        nami: {
+                            sage: '#7FB5B5',      /* Verde agua del logo */
+                            sageDark: '#5D9494',
+                            sageLight: '#EBF5F5',
+                            pink: '#F5B8C6',      /* Corazón pastel del logo */
+                            pinkLight: '#FDF2F5',
+                            cream: '#FBF9F5',     /* Fondo crema jabón */
+                            soap: '#EFECE6',
+                            ink: '#2C3E3E',       /* Texto oscuro suave */
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #FBF9F5;
+            color: #2C3E3E;
+        }
+        .wave-bg {
+            background-image: radial-gradient(circle at 15% 50%, rgba(127, 181, 181, 0.14) 0%, transparent 50%),
+                              radial-gradient(circle at 85% 30%, rgba(245, 184, 198, 0.18) 0%, transparent 50%);
+        }
+        .glass-nav {
+            background: rgba(251, 249, 245, 0.90);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .card-hover {
+            transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 35px -10px rgba(93, 148, 148, 0.22);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
 </head>
 <body class="font-sans antialiased selection:bg-nami-pink selection:text-nami-ink">
 
@@ -14,7 +85,20 @@
     <!-- BARRA DE NAVEGACIÓN SUPERIOR -->
     <header class="fixed top-8 sm:top-9 left-0 right-0 z-40 glass-nav border-b border-nami-sage/15">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
-<!-- ... existing code ... -->
+            <!-- Marca & Logo -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-12 h-12 rounded-full overflow-hidden border-2 border-nami-sage/40 shadow-sm bg-white flex items-center justify-center relative">
+                    <img src="Logo.jpeg" alt="Nami Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" class="w-full h-full object-cover">
+                    <div class="hidden w-full h-full bg-nami-sageLight items-center justify-center text-nami-sageDark font-serif font-bold text-xl">
+                        N
+                    </div>
+                </div>
+                <div>
+                    <span class="font-serif text-2xl sm:text-3xl font-bold tracking-tight text-nami-sageDark block leading-none">Nami</span>
+                    <span class="text-[10px] uppercase tracking-[0.22em] text-nami-ink/70 font-semibold">Dulzura y Amor</span>
+                </div>
+            </a>
+
             <!-- Acciones Rápidas -->
             <div class="flex items-center gap-3 sm:gap-5">
                 <a href="#filosofia" class="hidden md:inline-block text-sm font-medium text-nami-ink/80 hover:text-nami-sage transition-colors">Sin Químicos</a>
